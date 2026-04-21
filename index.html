@@ -219,6 +219,21 @@
       color: var(--muted);
     }
 
+    /* Sloth */
+    .sloth-wrap {
+      position: fixed;
+      top: 0;
+      right: 32px;
+      z-index: 10;
+      pointer-events: none;
+      animation: sway 5s ease-in-out infinite;
+      transform-origin: 50% 0;
+    }
+    @keyframes sway {
+      0%,100% { transform: rotate(-2deg); }
+      50%      { transform: rotate(2deg); }
+    }
+
     /* Footer */
     footer {
       position: relative;
@@ -231,6 +246,49 @@
   </style>
 </head>
 <body>
+  <!-- sloth hanging from top-right -->
+  <div class="sloth-wrap">
+    <svg width="90" height="200" viewBox="0 0 90 200" xmlns="http://www.w3.org/2000/svg">
+      <!-- branch -->
+      <rect x="0" y="8" width="90" height="7" rx="3.5" fill="#2a1f15"/>
+      <!-- claws left -->
+      <line x1="26" y1="15" x2="22" y2="24" stroke="#1a1208" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="30" y1="15" x2="28" y2="25" stroke="#1a1208" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="34" y1="15" x2="34" y2="25" stroke="#1a1208" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- claws right -->
+      <line x1="56" y1="15" x2="56" y2="25" stroke="#1a1208" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="60" y1="15" x2="62" y2="25" stroke="#1a1208" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="64" y1="15" x2="68" y2="24" stroke="#1a1208" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- left arm -->
+      <path d="M30,22 Q18,60 28,95" fill="none" stroke="#5c3d2a" stroke-width="11" stroke-linecap="round"/>
+      <!-- right arm -->
+      <path d="M60,22 Q72,60 62,95" fill="none" stroke="#5c3d2a" stroke-width="11" stroke-linecap="round"/>
+      <!-- body -->
+      <ellipse cx="45" cy="108" rx="21" ry="24" fill="#5c3d2a"/>
+      <!-- belly -->
+      <ellipse cx="45" cy="112" rx="12" ry="14" fill="#7a5540"/>
+      <!-- head -->
+      <circle cx="45" cy="152" r="26" fill="#5c3d2a"/>
+      <!-- face mask -->
+      <ellipse cx="45" cy="155" rx="18" ry="16" fill="#8b6347"/>
+      <!-- left eye -->
+      <circle cx="37" cy="150" r="7" fill="#1a0e07"/>
+      <circle cx="37" cy="150" r="4.5" fill="#2d1a0d"/>
+      <circle cx="35" cy="148" r="1.5" fill="rgba(255,255,255,0.5)"/>
+      <!-- right eye -->
+      <circle cx="53" cy="150" r="7" fill="#1a0e07"/>
+      <circle cx="53" cy="150" r="4.5" fill="#2d1a0d"/>
+      <circle cx="51" cy="148" r="1.5" fill="rgba(255,255,255,0.5)"/>
+      <!-- sleepy lids -->
+      <path d="M30,147 Q37,143 44,147" fill="#5c3d2a" stroke="none"/>
+      <path d="M46,147 Q53,143 60,147" fill="#5c3d2a" stroke="none"/>
+      <!-- nose -->
+      <ellipse cx="45" cy="159" rx="4" ry="2.5" fill="#3a2214"/>
+      <!-- smile -->
+      <path d="M39,165 Q45,170 51,165" fill="none" stroke="#3a2214" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+  </div>
+
   <main>
     <section class="hero">
       <div class="avatar">W</div>
